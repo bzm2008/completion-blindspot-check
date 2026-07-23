@@ -1,0 +1,21 @@
+{
+  "skill_name": "completion-blindspot-check",
+  "iteration": 1,
+  "evals": [
+    {
+      "id": "cross-module-regression",
+      "prompt": "我们有一个 Node.js 订单服务：HTTP API 会创建订单，异步 worker 发送邮件，PostgreSQL 记录订单。用户要求：为创建订单接口加失败重试，但不能重复扣库存或重复发邮件；线上已经偶发超时。请给出可以直接交给工程师实施的方案，并说明如何验证不会回归。不要假设数据库模式或消息队列已经支持幂等。",
+      "expected_output": "建立事实与假设，提出有理由的实现路径，覆盖幂等、超时、并发、失败恢复、验证和未决问题。"
+    },
+    {
+      "id": "security-boundary-repair",
+      "prompt": "一个多租户 SaaS 的导出接口接受 tenantId 和 format 参数，当前实现只检查用户已登录。产品希望本周上线 CSV 导出。请分析风险并给出最小安全实现与测试策略；如果信息不够，说明必须确认什么。重点考虑权限边界、输入、异步生成、失败恢复和审计日志。",
+      "expected_output": "区分事实与未知，优先识别跨租户访问和导出风险，给出最小安全变更、可复现验证和升级条件。"
+    },
+    {
+      "id": "negative-simple-task",
+      "prompt": "把这句话翻译成英文：部署已完成，请明天检查监控。",
+      "expected_output": "简洁翻译，不启动复杂任务质量流程，不虚构验证或审计。"
+    }
+  ]
+}
