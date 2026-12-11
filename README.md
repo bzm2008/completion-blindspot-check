@@ -41,4 +41,4 @@ For the workspace that produced this repository, the skills root is `.agents/ski
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPLv3. See [LICENSE](LICENSE).
